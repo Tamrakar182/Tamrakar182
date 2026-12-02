@@ -65,15 +65,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 14 July 2023 - To: 30 November 2026
+From: 14 July 2023 - To: 01 December 2026
 
-Total Time: 3,159 hrs 56 mins
+Total Time: 3,165 hrs 32 mins
 
-Kotlin                   1,427 hrs 41 mins     >>>>>>>>>>>--------------   45.18 %
-TypeScript               1,242 hrs 30 mins     >>>>>>>>>>---------------   39.32 %
+Kotlin                   1,430 hrs 2 mins      >>>>>>>>>>>--------------   45.18 %
+TypeScript               1,242 hrs 30 mins     >>>>>>>>>>---------------   39.25 %
 JavaScript               74 hrs 55 mins        >------------------------   02.37 %
-JSON                     56 hrs 47 mins        -------------------------   01.80 %
-Other                    30 hrs 45 mins        -------------------------   00.97 %
+JSON                     57 hrs 19 mins        -------------------------   01.81 %
+Other                    30 hrs 51 mins        -------------------------   00.97 %
 ```
 
 <!--END_SECTION:waka-->
