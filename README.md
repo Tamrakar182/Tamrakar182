@@ -22,7 +22,7 @@
 
   - 👋 Hi, I’m @Tamrakar182.
   - 👀 I’m interested in computers.
-  - 🌱 I’m currently learning Android Development with Jetpack Compose.
+  - 🌱 I’m currently learning Kotlin and Kotlin Multiplatform.
   - 💞️ I’m looking to collaborate on open source projects.
   - 📫 How to reach me: manjultamrakar4@gmail.com
   
